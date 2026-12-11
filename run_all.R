@@ -1,6 +1,6 @@
 # Master Driver Script: Genetic Architecture of Longevity & Immunity
 # Author: Taryn Conyers-Casey
-# Purpose: Execute full analysis pipeline from raw data to immunity comparisons
+# Purpose: Execute full analysis pipeline from raw data to longevity, immunity, and stress comparisons
 
 # Initialize environment
 source(".Rprofile")
